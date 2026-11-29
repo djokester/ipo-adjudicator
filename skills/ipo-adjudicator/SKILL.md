@@ -1,6 +1,7 @@
 ---
 name: ipo-adjudicator
 description: "Investigate IPO red flags and public-offering disclosures from a company name, ticker, or filing URL. Analyse DRHP, RHP, S-1, F-1, OFS, CARO, pre-IPO sales, and SME issues. Produce a cited due-diligence memo for current offers, historical filings, or post-listing reviews. Not for personal allotment status, grey-market premium tracking, or trading."
+license: CC-BY-NC-4.0
 compatibility: "Full research requires access to public web sources or supplied documents. Use the available search, page and PDF tools. Shell and local PDF tools are optional."
 metadata:
   version: "1.0.0"

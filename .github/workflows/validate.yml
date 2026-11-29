@@ -28,6 +28,7 @@ jobs:
           skills-ref validate skills/ipo-adjudicator
       - name: Check local references and version
         run: |
+          cmp LICENSE skills/ipo-adjudicator/LICENSE
           python - <<'PY'
           import re
           from pathlib import Path
