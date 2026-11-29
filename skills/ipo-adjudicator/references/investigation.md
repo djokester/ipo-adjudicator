@@ -28,6 +28,8 @@ Use a published operating measure only with its definition. Examples include cus
 
 Keep a working ledger with the claim, issuer evidence, independent record, strongest contrary evidence, materiality and status. Use statuses such as corroborated, qualified, contradicted, or unresolved. Two outlets quoting the same source provide a single line of evidence.
 
+Identify the origin of each record. An exchange-hosted prospectus still reflects issuer disclosure. A customer, lender, shareholder or commissioned expert may independently publish a useful record and still have an interest in the outcome. State the fact their record verifies and which conclusions depend on the issuer or remain inference.
+
 - Follow the money and timeline. For material transactions, compare the issuer's account with verifiable corporate relationships, counterparty filings or public awards, and with the dated cash or accounting impact. Check whether public financial or operational claims refer to the same entity and period, and whether later corrections supersede them.
 - For litigation and enforcement, verify the party identity, exact entity affected, amount claimed versus provision, docket or order number, date, procedural status, any stay or appeal and company response. Attribute allegations to a specific source and distinguish notices, interim actions, final findings and resolutions. Identify which docket, registry or publisher was checked when nothing turned up.
 - Check both the strongest supported concern and the best explanation for it. A reported claim left unresolved, inaccessible primary material or a namesake match merits a stated limitation. Do not infer misconduct from a timing gap, related-party status or weak cash conversion alone.

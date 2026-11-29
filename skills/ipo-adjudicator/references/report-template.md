@@ -34,10 +34,12 @@ Walk through the most consequential bridge from profit to cash, funding or reinv
 
 Summarize material control, promoter incentives, connections, related-party flows, audit matters and legal or regulatory exposure. Then document the questions that could change the judgment. Keep allegations attributed and dated.
 
-| Material question | Filing disclosure | Independent evidence and strongest counterpoint | Finding and materiality |
+| Material question and cutoff | Filing disclosure or calculation | Independent evidence and strongest counterpoint | Finding, materiality and unresolved detail |
 | --- | --- | --- | --- |
 
 Label findings **corroborated**, **qualified**, **contradicted**, or **unresolved** when the label helps. State where an independent record was unavailable, and which sources or parties were checked. A filing statement alone can establish what the issuer disclosed.
+
+For a numerical disagreement, show the original claim and the reconciled figure with their respective dates and definitions. For a retrospective, show the original expectation beside the comparable observed outcome. When there is no comparable figure, record which missing input prevents the comparison.
 
 ### Pricing, valuation and sensitivities
 

@@ -42,8 +42,9 @@ For any other harness that supports the [Agent Skills format](https://agentskill
 Use ipo-adjudicator to investigate Swiggy Limited's IPO.
 Use ipo-adjudicator to investigate Swiggy Limited as of its first public draft.
 Use ipo-adjudicator to investigate this prospectus: <public URL>.
+Use ipo-adjudicator to compare two issuers' use of proceeds and check what happened after listing.
 ```
 
 In Claude Code you can also enter `/ipo-adjudicator Swiggy Limited`. In Codex you can select `$ipo-adjudicator` and provide the issuer in the prompt. The skill uses whatever public web and PDF tools your harness makes available. It requires no separate runtime, API key, or account. If the harness lacks web access, provide the filing or its text and expect a limited report that identifies any unverified claims.
 
-The output includes a filing timeline, offer and ownership bridge, financial reconstruction, independent checks, valuation where supported, and a source register. The skill saves a Markdown report when it can write files and returns it in chat otherwise.
+The output includes a filing timeline, offer and ownership bridge, financial reconstruction, independent checks, valuation where supported, and a source register. For a narrower question, it can test a specific claim, compare comparable figures across issuers, or check an original prospectus against later disclosures. The skill saves a Markdown report when it can write files and returns it in chat otherwise.
