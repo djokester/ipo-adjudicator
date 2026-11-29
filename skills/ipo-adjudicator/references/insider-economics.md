@@ -1,0 +1,25 @@
+# Insider economics and capital history
+
+Trace which holders funded the issuer, which owners received cash on secondary transactions, and what each significant seller earns and retains at the offer. Complete this for an offer for sale (OFS) even when the issuer receives no proceeds. For a primary-only issue, show the same capital history and dilution and mark selling-holder gains N/A.
+
+## Build the ledger
+
+1. Read **Capital Structure**, **Basis for Offer Price**, **History and Certain Corporate Matters**, the selling-holder disclosures, and **Our Promoters and Promoter Group**. Cross-check the equity, share-based payment, related-party and subsequent-event notes. For non-Indian filings, look for capitalization, recent unregistered sales, principal and selling shareholders, dilution, and related transactions. Later addenda, placement notices and official allotment or closing records may update the terms.
+2. Capture every disclosed allotment, primary round, secondary transfer, gift, bonus, split, conversion and placement for at least the three years before the controlling filing. Include relevant earlier entry rounds or promoter transfers even if they are outside that window. Reconcile opening holdings to disclosed pre-offer shares and flag gaps rather than filling them with assumed transactions.
+3. Record each date, transaction type, seller and buyer (including disclosed relationships), security and rights, number of shares, per-share price or noncash consideration, and the recipient of cash. A gift disclosed as such has zero transfer consideration. Keep that separate from the donor's cost, the recipient's acquisition or tax basis, and any later weighted average cost of acquisition (WACA). Distinguish an undisclosed price from disclosed zero consideration.
+4. Convert historical shares and prices to the offer-share basis. For a split or bonus, multiply historical shares by the applicable shares-after-per-share-before factor and divide historical per-share price by the same factor. Check face value, cumulative adjustments, fractional entitlements and what the issuer has already adjusted. For partially paid, convertible or preferred securities, explain the conversion ratio, any later payment and different economic rights. Compare only defensible equivalent prices. If currencies differ, show the exchange rate and date or report each in its original currency.
+
+| Date | Transaction and parties | Original security, shares and consideration | Normalized shares and price | Beneficiary or relevant rights | Source |
+| --- | --- | --- | --- | --- | --- |
+
+## Compare each holder and round with the offer
+
+- Use the selling holder's disclosed **WACA** and quote its population, date, treatment of gifts or conversions, and the exact note locator. A primary or secondary transaction WACA from **Basis for Offer Price** may cover a different population or window. Present that as a separate benchmark. If reconstructing a cost, use total disclosed consideration for the matched lots divided by their normalized share count. State the lot and weighting assumptions. Keep unknown-cost lots separate.
+- Show each relevant round's normalized price and compare both band ends or the verified final price to it. Use `offer price ÷ comparable entry price` for the multiple and `(offer price ÷ comparable entry price − 1) × 100` for the percentage step-up. State which security rights and dilution make the comparison meaningful. Share-price moves across rounds are distinct from changes in enterprise or equity valuation. When a comparable cost is zero, unavailable or not meaningful, leave the multiple uncomputed and explain why.
+- For each selling holder and each applicable price, show shares sold, gross proceeds (`shares sold × price`), and the estimated pre-tax, pre-fee gain (`shares sold × (price − matched cost per share)`) if the sold shares' cost can be supported. If only a holder-level WACA is available, mark the estimate as a WACA-based illustration and disclose the assumption. Do not infer a tax basis or a realized gain from transfer consideration alone.
+- Show pre- and post-offer holdings and voting interests, the percentage of the holding sold, retained shares and disclosed lock-in or pledge terms. Use the post-offer capitalization for dilution and ownership. Reconcile any retained stake, voting rights and lock-in separately from selling economics.
+
+| Seller | Shares sold and cost basis | Offer price, multiple and gross proceeds | Estimated gain and basis | Retained holding, lock-in and pledges | Sources |
+| --- | --- | --- | --- | --- | --- |
+
+Check for recent low-price insider transfers or gifts, related buyers, bonus issues shortly before filing, large step-ups across comparable rounds and pledged promoter shares. Report the timing, magnitude and disclosed explanation. Consider different rights, arm's-length transactions, restructurings and the absence of a verified final price before forming a conclusion. If offer pricing is pending, still show the ledger and ownership, with price-dependent comparisons marked Not assessable.

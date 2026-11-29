@@ -1,49 +1,89 @@
 # Targeted checks
 
-Use only the checks that could materially change the report. Each check needs a question, inputs from dated public records, a comparison or calculation, and an explicit limit if the inputs are incomplete.
+Complete the [core checks](core-checks.md) for every issuer. Use the modules here when their triggers apply and the extra analysis could change a finding. Cite dated inputs, define the basis of each comparison and state what the records leave unresolved.
 
-## Public narratives, accounting and market data
+## Revenue presentation and pass-throughs
 
-- For a numerical statement in an interview, presentation or company response, first find its original wording and date. Record the legal entity, geography, period, metric definition, and whether the number is audited, adjusted, an annualized run rate, or a target. Bridge it to the filing on the same basis. A calendar-year run rate and audited fiscal-year revenue cannot establish a contradiction on their own.
-- Rebuild adjusted EBITDA from statutory measures and show each adjustment. Analyze recurring share compensation, lease effects, deferred tax, fair-value changes and subsidies separately. A deferred-tax credit can raise net income without cash receipts. When leases matter, show the cash payment profile and classification so amounts already in CFO are not deducted again. For grants, distinguish eligibility, recognized income, receivables and actual collection.
-- For a tax claim, reconcile statutory and effective rates through the tax note and separate current expense, deferred expense and tax paid in the cash-flow statement. Identify prior-period adjustments, group offsets or one-offs only where disclosed. For a tax search or settlement, record the entity, period, amount and procedural status separately from the ordinary tax rate.
-- Check each market-sizing claim against the industry report's engagement, sponsor, date, dataset, definitions and methodology. Compare directly against an official or independent dataset on matching segments and geography where possible. Repeat citations to a single commissioned study carry the same evidentiary weight as the study.
+**Trigger** — The issuer handles third-party consideration or presents activity metrics alongside accounting revenue.
 
-## Cash float, covenant pressure and runway
+- For a distributor, agency or marketplace, identify who controls the good or service and bears inventory, credit and pricing risk. Bridge transaction value to recognized revenue using commissions, fees, discounts, returns, taxes and amounts remitted to others on a consistent basis.
+- For logistics, infrastructure or service operators, separate reimbursable charges and input-cost pass-throughs from retained fees. Compare take rates or contribution margins only on the activity that generates the numerator, with any excluded costs shown separately.
 
-- Separate cash owed to sellers or clients, restricted or pledged cash, working-capital financing, and freely available treasury cash. Test whether negative working capital reflects customer prepayments, lengthening supplier terms, or settlement timing. Model a fall in volumes or shorter settlement terms using disclosed balances or days as inputs.
-- Track lender statement discrepancies and later corrections by period, line item, lender and source. Capture amounts, basis and any auditor caveat from both versions. A corrected return may resolve a discrepancy without resolving the funding mismatch or any remaining qualification.
-- For material covenants, list the legal obligor, trigger, cure or waiver, date, balance affected, and contractual consequence. For a simple rate step-up, calculate applicable principal × incremental annual rate and prorate when the actual duration is known. Treat conversion, acceleration, default interest and collateral enforcement separately. Distinguish events that occurred from a prospective stress case.
-- For runway, start with dated unrestricted cash and short-term investments available to fund the business. Estimate recurring cash burn after separately showing working-capital movements, capex, leases and one-offs. Put debt maturities, committed spend and financing conditions on the timeline. Show scenarios and label assumed financing. Exclude prospective IPO cash from historical runway.
+## Cash float
 
-## Control, conflicts and pre-IPO transfers
+**Trigger** — Settlement timing, customer prepayments or supplier credit produces material operating liquidity.
 
-- Map material parties across ownership, executive and board roles, lending, selling, advising, supplying and pricing. Show each role with its dated evidence, financial size and safeguards. Trace payments and guarantees to the actual beneficiary. Identify economic exposure and capacity to influence a decision without assuming prohibited conduct.
-- For founder role changes, distinguish management authority, directorship, voting control, employee retention and restricted shares. For ESOPs or stock-appreciation rights, check vesting, settlement, cash versus equity terms, dilution, obligation holder, and the timing of any transfer or demerger. Recognize liabilities and associated payments in the relevant entity and period.
-- For gifts, buybacks, dividends, options or secondary transfers, reconstruct share counts and timing on a split-adjusted basis. Distinguish original cost, consideration on the immediate transfer and disclosed weighted average acquisition cost. Compare parent cash extraction and stated local funding needs. Reconcile lockups, free float and ownership with the final capitalization table.
-- For a repayment, sponsor commitment or investment in an affiliate, distinguish principal, gain or fees, liquidity retained at the issuer and cash passed to another entity. Test pre-IPO funding and IPO reimbursement as separate events. Compare control rights, credit support and minority co-investment to the share of capital each party supplies.
+- Reconcile amounts held for merchants, policyholders or customers to related liabilities. Separate restricted cash, advances and temporary settlement balances from funds available to the issuer.
+- For a distributor or prepaid subscription business, test whether a change in growth, refund volume or settlement terms would shrink the float. Calculate the sensitivity using disclosed working-capital balances or days and identify assumptions about seasonality.
 
-## Platforms, logistics and online intermediation
+## Brand, licence and supply dependence
 
-- Bridge gross order value, gross bookings, transaction value or pass-through costs to recognized revenue. Show separately what the issuer earns on commissions, advertising, fulfilment, financing or add-ons. Check order cancellations, taxes, incentives, marketplace versus inventory sales, and gross versus net presentation in the accounting policy. Use a take rate only on matching eligible activity.
-- Compare unit economics by cohort and geography where disclosed. Include fulfilment, inventory loss, returns, acquisition cost and shared overhead exclusions. Distinguish gross contribution on a narrow activity from profitability for the group. For a service such as food delivery operating inside a wider platform, label any internal allocation or missing segment data.
-- Test concentrations with disclosed identities, amounts, dates and related-party notes. If a named counterparty looks numerically consistent with an anonymized customer, show the comparison and plausible alternatives. Keep the identity unconfirmed unless an attributable source establishes it, and avoid treating aggregate concentration as its sales.
+**Trigger** — The issuer relies on intellectual property, a commercial licence or a supplier relationship it may not control.
 
-## Physical networks, property and licensing
+- For a franchise, trademark or manufacturing licence, identify the owner, operator, geographic rights, exclusivity, recurring fees, renewal conditions and consequences of a change of control or termination.
+- For a sole-source input, specialist technology or key component, compare contractual supply capacity with actual purchasing. Look for substitution rights, lead times, minimum commitments and costs of switching to an alternative.
 
-- For stores, warehouses, education centers and student housing, separate active from planned sites, owned from leased or franchise sites, mature from young cohorts, and reported occupancy from the denominator it uses. Connect site contribution to fit-out capex, rent escalations, lease term, refunds or bad debt, and central costs. For franchise or distribution rights, read rollout obligations, exclusivity, territory and termination conditions.
-- For rental fleets, trace cash spend and depreciation by asset cohort, utilization, refurbishment and recovery costs, useful life and residual sale proceeds. Distinguish cash investment in replacement assets from growth capex where disclosed. Compare historical asset yields at similar fleet ages.
-- For developers, separate bookings, collections, handovers, recognized revenue and construction spend. Test sales channel assertions with a disclosed lead or booking denominator and look up relevant project registration records for scope or dates. For media rights, trace the effective delivery or acceptance condition, contract assets, collections and material single-customer exposures.
-- For regulated or industrial products, bridge volume and revenue to realized price and margin after excise, feedstock, tariff, transport or other pass-throughs. Align production, capacity and sales periods. Distinguish an announced plan, a signed contract, a closed acquisition and operational capacity. Verify conditions, dates and approvals where material. For IP and supply dependence, identify who owns the rights, who can sell in the territory, royalty terms and any termination or substitution risk.
-- For an emissions or sustainability label, distinguish the legal company name, described production route and actual certification. Verify the applicable taxonomy, emissions boundary and measurement period. A renewable input or a planned investment can support a limited operating claim without establishing product qualification.
+## Distribution and receivable quality
 
-## Lenders, payments and insurance
+**Trigger** — Sales depend on intermediaries or credit terms materially affect revenue quality.
 
-- For credit portfolios, reconcile opening loan assets plus disbursements and acquired balances less collections, sales and write-offs to closing assets if the data permits. Compare managed and on-balance-sheet assets, disbursement trends, yields, delinquencies, provisioning, concentration and liability maturity. Growth in the stock of loans can coexist with lower new lending.
-- For payments, separate transaction volume and value from direct revenue. Check rail statistics, effective fee rules, incentive arrangements, cross-sell and compliance costs. For insurance, separate premiums booked by carriers from net distributor fees. Identify the regulated entity and the effective rule date, then compare commissions and marketing or service payments in matching periods. Avoid attributing an entire bundled segment to one activity.
-- For asset managers, compare assets, fee yields, distribution costs and dependence on sponsors or licensors. Separate dividends, advisory or royalty fees, gains on seed investments, funds' commitments and the manager's own cash needs. For any regulatory exposure, validate the rule, entity, period and scope with the regulator.
+- For a dealer network, sales agency or reseller, compare active accounts with signed accounts, and distinguish end demand from stock shipped to the channel. Examine customer churn, return rights, channel incentives and guarantees.
+- For material trade credit, compare receivable ageing, overdue exposure, expected credit losses, write-offs and subsequent collections. Use comparable periods and separate ordinary trade receivables from bills not yet due, contract assets and related-party loans.
 
-## Post-listing and external records
+## Sites and fleets
 
-- Compare offer documents to exchange-filed results, capex or use-of-proceeds monitoring, insider holdings and regulator updates. Use the first comparable period as well as the latest if it helps establish timing. Compare voluntary narrative targets only with outcomes mapped to the same definition.
-- For a complaint about a contract, license or approval, find the original notice, proceeding, signed order or procurement record. Check chronology, legal entity and latest verified procedural status. A cause list establishes a scheduled hearing. A complaint, bid, regulatory inquiry, awarded contract and cash receipt are distinct events. Check the issuer's response and record any missing public finding.
+**Trigger** — Growth depends on adding or replacing physical locations or operating assets.
+
+- For a branch, service site or warehouse network, reconcile planned, open and mature sites. Compare occupancy or throughput on the same capacity basis, and connect site contribution to rent, fit-out cost and central overhead.
+- For transport, rental or production fleets, compare utilized and available assets by age, maintenance and downtime. Separate replacement from expansion spend, and reconcile lifetime economics to depreciation and residual proceeds.
+
+## Contract revenue
+
+**Trigger** — Long-term contracts, staged delivery or performance commitments affect revenue recognition.
+
+- For construction, enterprise services or milestone-based manufacturing, compare contracted backlog, delivery or acceptance, invoices, recognized revenue and cash collections. Identify cancellable orders, conditional awards and significant changes to estimated completion costs.
+- For multi-part contracts or bundled services, identify which obligations are distinct and what triggers recognition. Test exposure to disputed milestones and explain how unbilled assets, retainage, advances or penalties affect the cash profile.
+
+## Regulated pricing
+
+**Trigger** — Tariff orders, administered fees, subsidies or statutory levies affect realized prices.
+
+- For a utility, infrastructure concession or regulated service, match the tariff decision and effective date to eligible geography and customer classes. Separate statutory or contractual pass-throughs from margin retained by the issuer.
+- For a capped price or fee, compare realization per unit, product mix and input costs. Show the lag between an input-cost movement and recovery, and identify exposure if recovery is capped, conditional or delayed.
+
+## Sustainability and origin claims
+
+**Trigger** — The offer case depends on a claim about emissions, local origin, certification or environmental eligibility.
+
+- For an emissions, resource-efficiency or climate claim, verify the standard, boundary, scope, baseline and measurement period with the underlying record. Distinguish verified current performance from targets, offsets and avoided emissions.
+- For a domestic-origin, certified-product or environmental eligibility claim, trace the relevant designation to the qualifying entity, site or product. Compare verified coverage with total sales or production and check the certification period and conditions.
+
+## Contractual pressure
+
+**Trigger** — Covenants, guarantees, commitments or conditional funding could materially change liquidity or ownership.
+
+- For a financing covenant or minimum-purchase commitment, identify the legal obligor, measurement date, trigger, cure and contractual consequences. Quantify the cash-flow or debt-service effect under the disclosed terms and assumptions.
+- For an acceleration, collateral call or conditional facility, distinguish an observed event, written waiver, pending consent and scenario assumption. Estimate runway from available cash, recurring burn, maturities and committed spending on aligned dates.
+
+## Adjusted measures and grants
+
+**Trigger** — Management emphasizes adjusted results or material profit depends on public support.
+
+- For adjusted EBITDA, normalized earnings or a similar measure, rebuild the bridge to statutory results. Show recurring and one-off adjustments separately, including noncash items, lease effects and fair-value movements where relevant.
+- For a grant, tax credit or subsidy, trace eligibility, recognition, receivables, cash collection and any clawback conditions. Show results before and after support when the inputs reconcile.
+
+## Financial-services balance sheets
+
+**Trigger** — The issuer lends, underwrites, distributes financial products or holds assets for clients.
+
+- For a lender, use the [loan roll-forward](investigation.md#lender-loan-roll-forward). Compare originations, runoff, delinquency, loss coverage and liability maturity, and keep managed and on-balance-sheet portfolios separate.
+- For an insurer, distributor or asset manager, separate client assets or premiums from assets, income and obligations attributable to the issuer. Compare fee yield, commission or loss ratios and capital needs on matching definitions.
+- For a payments or custody business, track the custody and settlement obligations, permitted fee streams, guarantees and required capital. A scale metric such as payment volume or assets administered is evidence of activity. Compare it with the revenue and costs it generates.
+
+## SME issues
+
+**Trigger** — The offer uses an SME or comparable junior-market route, or the exchange classifies the issuer under a distinct small-issue regime.
+
+- Verify the listing board and dated exchange rules. Check entry criteria, lot size, investor allocations, underwriting, market-making and any migration or lock-in requirements that apply to this offer.
+- Split fresh shares, sales by existing holders and reserved shares before calculating the public float. If issued shares are thinly distributed, quantify free float and holder concentration using the offer and allotment records and state what pre-listing terms can establish about liquidity.
+- Compare proposed funding with the age and scale of the audited business, prior equity infusions and closely held ownership. Check related-party flows, changes in group perimeter and commitments against the same locations in the [core checks](core-checks.md).

@@ -1,57 +1,83 @@
-# Report template
+# Due-diligence memo template
 
-Adapt these sections to the issuer, filing stage, user's scope and strength of evidence. Replace all placeholders. Explain material gaps once where they matter. Give meaningful figures and findings before generic sector context.
+Use the full memo for grade A, narrow it to the evidence read for grades B and C, and use the lead sheet for grade D. Keep cells to one or two short sentences. Put extended reasoning below the relevant table or in the appendix. Delete example rows and empty detail tables. Retain every core check in all variants.
 
-## IPO investigation: Issuer legal name
+## IPO investigation · Issuer legal name
 
-**As of:** YYYY-MM-DD · **Market and venue:** … · **Offer stage:** … · **Latest public filing reviewed:** … [S1]
+**Evidence grade** A, B, C, or D · **As of** YYYY-MM-DD · **Status checked** YYYY-MM-DD
 
-### Judgment
+**Market and venue** … · **Offer stage** … · **Display units** currency and scale
 
-Give a reasoned assessment in a short paragraph. Specify which issuer proposition the evidence supports, qualifies, materially challenges or leaves unresolved. Include the best evidence on each side and explain the confidence of the conclusion. Follow with three to five substantive findings, anchored in figures or dated records where possible. State what would change the assessment most.
+**Operative record reviewed** exact document, version and date [S#], or scope and reason unavailable
 
-### Filing history and economics
+### Judgment and ranked flags
 
-| Public date | Document or event | What changed or was confirmed | Source |
+Give the central assessment, its best supporting evidence and strongest countercase, and the fact most likely to change it. Start with the most consequential supported finding. Rank by impact and strength of evidence. Reserve **High** for potentially consequential issues such as effects on offer economics, cash generation, control, or the ability to operate. Use **Medium** for a meaningful but more contained issue and **Low** for a limited issue worth tracking. State the evidentiary limits separately from severity. If the record is too limited for a finding, start with what can be verified and what remains open.
+
+| Severity | Finding and exposure | Evidence ID | Countercase | What would resolve it |
+| --- | --- | --- | --- | --- |
+
+### Core check scorecard
+
+Render one row per C01–C16 from [core checks](core-checks.md) in order, per issuer. Use only **Flag**, **Watch**, **Clear**, **N/A**, or **Not assessable**. Use a short evidence-backed reason and source IDs or name the missing record or stage. Report unavailable inputs in the scorecard or evidence limits instead of repeating empty detail rows.
+
+| ID and check | Status | Result or specific gap | Source |
 | --- | --- | --- | --- |
 
-| Measure | Disclosed or calculated amount | Basis and beneficiary | Source |
-| --- | --- | --- | --- |
-| Fresh issue and existing-holder sales | … | Shares, price and proceeds where available | … |
-| Net fresh proceeds and uses | … | Expenses and major intended recipients | … |
-| Ownership and dilution | … | Before and after on consistent share counts | … |
+### Filing record, offer economics and control
 
-### Business, earnings and cash
-
-Explain the revenue model and what drives margins, capital needs and the largest exposures. Use a table to compare the relevant periods and reconstruct reported performance. Identify currency, units, accounting basis, perimeter and period lengths. Keep materially different periods separate. Use sources in the relevant rows or headers.
-
-| Metric | Prior annual periods | Latest comparable period | Calculation, explanation and source |
+| Public date | Document or event | Change, status or remaining condition | Source |
 | --- | --- | --- | --- |
 
-Walk through the most consequential bridge from profit to cash, funding or reinvestment. Explain what makes the headline trend durable or fragile. For a financial institution, use sector metrics and explain how they connect to funding and risk.
+Show proposed, priced and final allotment terms separately. Reconcile fresh issuance, offer for sale, discounts, offer expenses and before-and-after share counts. Give beneficiaries, amounts and the remaining proceeds to be deployed.
 
-### Ownership, governance and independent checks
+| Seller or round | Event date, shares, linked party and basis | Normalized cost or WACA | Offer comparison and estimated gross gain | Remaining holding, lock-in or pledge | Source |
+| --- | --- | --- | --- | --- | --- |
 
-Summarize material control, promoter incentives, connections, related-party flows, audit matters and legal or regulatory exposure. Then document the questions that could change the judgment. Keep allegations attributed and dated.
+| Object and recipient | Allocation or amount paid | Creditor or sponsor role and relationship | Verification or conflict mitigation | Source |
+| --- | --- | --- | --- | --- |
 
-| Material question and cutoff | Filing disclosure or calculation | Independent evidence and strongest counterpoint | Finding, materiality and unresolved detail |
+### Business, earnings, cash and audit
+
+Describe the revenue model, capital needs, concentrations and key drivers. Show periods, currency, scale, accounting basis and perimeter. Give the complete quantitative bridge and identify material differences in selected accounting bases. For financing businesses show the loan or AUM roll-forward separately from costs and disbursement trends.
+
+| Comparable metric and basis | Earlier periods | Latest period | Explanation and source |
 | --- | --- | --- | --- |
 
-Label findings **corroborated**, **qualified**, **contradicted**, or **unresolved** when the label helps. State where an independent record was unavailable, and which sources or parties were checked. A filing statement alone can establish what the issuer disclosed.
+| Entity, period and auditor document | Clause, observation and amount | Auditor status, issuer response or corrective action | Recurrence or evidence needed | Source |
+| --- | --- | --- | --- | --- |
 
-For a numerical disagreement, show the original claim and the reconciled figure with their respective dates and definitions. For a retrospective, show the original expectation beside the comparable observed outcome. When there is no comparable figure, record which missing input prevents the comparison.
+### Governance and independent checks
 
-### Pricing, valuation and sensitivities
+Cover material ownership, people, group and IP perimeter, related-party flows, legal or regulatory exposure, and conditions. For each claim, show the exact definition and date, evidence on both sides, and whether it is corroborated, qualified, contradicted, or unresolved. Describe actions and numbers in neutral language. Attribute allegations and include their latest verified procedural stage. Preserve wording from a regulator or court only when a short, attributed quotation is needed.
 
-Include verified inputs, formulas, peer selection and material adjustments. Consider both endpoints when a price band is available, and label any scenario assumptions. If the current stage or evidence does not support a calculation, say which input is pending. Keep subsequent market prices separate from the issue price.
+| Question | Dated filing disclosure or calculation | Independent evidence or countercase | Result and change needed |
+| --- | --- | --- | --- |
 
-### What to watch
+### Pricing, outcomes and what to watch
 
-List the few highest-priority unanswered questions. For each, say why it matters and identify the document, disclosure or observable outcome that could resolve it. Call out any unreviewed record that materially limits the judgment.
+Use only verified valuations or explained scenarios based on cited inputs. Provide dates, share and EV bases, band endpoints when known, comparable definitions and a reason for peer selection. For a retrospective, show the original expectation and comparable post-listing result side by side. Finish with the few disclosures or developments that would change the view.
 
-### Sources
+### Evidence limits and source register
 
-Assign one ID to each distinct dated document or dataset. Use IDs alongside the associated statement or table row. Link to the document itself when possible and use locators such as printed page, PDF page, named section, table, note, order number or announcement paragraph.
+State which versions, sections, datasets or records were unavailable, what was done to recover them, and which judgment each gap affects. Use one ID per distinct document or dataset. Record the actual source URL, or filename for a supplied document, and an observed locator. Put only legitimately observed URLs and locators in the report.
 
-- **S1** — Issuer. *Exact filing title and version*. Publication date. Printed pages or sections. [Official document](https://example.com/).
-- **S2** — Independent publisher. *Title*. Publication date. Locator or search parameters where applicable. [Record](https://example.com/).
+| ID | Publisher, title, version and public date | URL or supplied filename | Observed locator | Access status or result |
+| --- | --- | --- | --- | --- |
+
+Access statuses are **read**, **partial**, **notice only**, **secondary**, **lead**, and **blocked**. Distinguish search or retrieval attempts from reviewed evidence. Record only read sections for **partial**. Where necessary, write `locator unavailable (secondary)`. A mirror may be listed under the original document ID with the actual access path and does not count as a second source.
+
+### Calculation appendix
+
+| Metric, date and perimeter | Formula | Inputs, units and source locators | Result and remaining difference |
+| --- | --- | --- | --- |
+
+Show reproducible calculations for material comparisons, including proceeds, seller economics, financial ratios, the cash reconciliation, lender roll-forward or valuation if used. Explain each adjustment and whether figures are rounded.
+
+## Short-form brief
+
+When the user asks for a brief, use the same header, short judgment, ranked findings, compact 16-row scorecard, evidence limits and source IDs. Include only controlling tables and put detailed computations in a short appendix. For grade B, name the filing version and sections actually read. For grade C, name the authoritative confirmation and date, list the notices and other records read, and label any secondary reconstruction. Withhold unsupported numbers at every grade.
+
+## Grade D lead sheet
+
+Aim for about two pages. Provide the header and filing status gap, short verified issuer context, competing identity or stage hypotheses where relevant, a compact 16-row scorecard, and a prioritized list of exact filings, sections, official sources or responses still needed. Include a small source and access register. Keep leads distinct from verified claims. Add a focused question or request for a document only as an optional route to improve the result.
