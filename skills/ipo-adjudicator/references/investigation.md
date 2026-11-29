@@ -36,7 +36,7 @@ Use the issuer's indirect cash flow reconciliation and the supporting notes. If 
 
 ### Ratio checks
 
-- Before interpreting a change in a ratio, show its numerator and denominator for every period alongside the ratio and explain which series changed. Confirm both use comparable definitions, cutoffs, currency, units, reporting perimeter and filing version, or explicitly bridge to a common basis. For example, higher operating expense per unit disbursed can result from falling disbursements even when expense is flat. Leave unsupported or nonpositive denominators uncomputed where they make the ratio meaningless.
+- Before interpreting a change in a ratio, show its numerator and denominator for every period alongside the ratio and explain which series changed. Confirm both use comparable definitions, cutoffs, currency, units, reporting perimeter and filing version, or explicitly bridge to a common basis. A ratio can rise when its denominator falls while its numerator stays flat. Leave unsupported or nonpositive denominators uncomputed where they make the ratio meaningless.
 
 ### Lender loan roll-forward
 
@@ -55,6 +55,6 @@ Identify the origin of each record. An exchange-hosted prospectus still reflects
 
 ## Valuation and uncertainty
 
-Use verified prices and share counts for post-offer market capitalization. For enterprise value, show the bridge to debt, cash and other relevant claims using one stated date and consistent treatment of proceeds. Use a pro forma basis only if proceeds, expenses and debt movements can be estimated without double-counting. Do not show P/E or EV/EBITDA with unsupported or nonpositive denominators. Match peer measures by period, accounting basis, economic model and growth or risk profile. If comparable pricing inputs are missing, state what valuation can and cannot be assessed.
+Use the verified final offer price or both verified public band endpoints for post-offer market capitalization, using a supported share count at each price. If neither a public band nor a final price has been disclosed, C15 is **Not assessable**. Show peer and last-round context only, labeled as non-offer prices, and leave offer valuation uncomputed. For enterprise value, show the bridge to debt, cash and other relevant claims using one stated date and consistent treatment of proceeds. Use a pro forma basis only if proceeds, expenses and debt movements can be estimated without double-counting. Do not show P/E or EV/EBITDA with unsupported or nonpositive denominators. Match peer measures by period, accounting basis, economic model and growth or risk profile.
 
 When quantifying a sensitivity would help, show the input, formula and result. Avoid implying that a scenario is a forecast. Close the investigation with the unresolved fact or disclosure that would change the view most, and where it might become publicly available.

@@ -71,6 +71,8 @@ The [validation workflow](.github/workflows/validate.yml) runs the Agent Skills 
 
 ## License
 
-IPO Adjudicator is licensed under [Creative Commons Attribution–NonCommercial 4.0 International](LICENSE). When sharing the skill or an adaptation, give appropriate credit to `djokester/ipo-adjudicator`, link to the license, and indicate changes. The installable package includes the [attribution notice](skills/ipo-adjudicator/NOTICE.md).
+Copyright (c) 2026 djokester
+
+IPO Adjudicator is licensed under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/). See the [license text](LICENSE). When sharing the skill or an adaptation, give appropriate credit to `djokester/ipo-adjudicator`, link to the license, and indicate changes. The installable package includes the [attribution notice](skills/ipo-adjudicator/NOTICE.md).
 
 For commercial use requiring permission, contact the [repository owner](https://github.com/djokester) for a separate license.

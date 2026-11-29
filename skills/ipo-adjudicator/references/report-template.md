@@ -1,6 +1,6 @@
 # Due-diligence memo template
 
-Use the full memo for grade A, narrow it to the evidence read for grades B and C, and use the lead sheet for grade D. Keep cells to one or two short sentences. Put extended reasoning below the relevant table or in the appendix. Delete example rows and empty detail tables. Retain every core check in all variants.
+Use the full memo for grade A, narrow it to the evidence read for grades B and C, and use the lead sheet for grade D. Keep cells to one or two short sentences. Put extended reasoning below the relevant table or in the appendix. Omit empty detail tables. Retain every core check in all variants.
 
 ## IPO investigation · Issuer legal name
 
@@ -31,8 +31,14 @@ Render one row per C01–C16 from [core checks](core-checks.md) in order, per is
 
 Show proposed, priced and final allotment terms separately. Reconcile fresh issuance, offer for sale, discounts, offer expenses and before-and-after share counts. Give beneficiaries, amounts and the remaining proceeds to be deployed.
 
-| Seller or round | Event date, shares, linked party and basis | Normalized cost or WACA | Offer comparison and estimated gross gain | Remaining holding, lock-in or pledge | Source |
+#### Insider economics
+
+Use one seller table. Show gross sale proceeds separately from estimated gain after deducting the acquisition basis, before tax and fees. Put the transaction ledger and comparisons to historical rounds in the [calculation appendix](#calculation-appendix).
+
+| Seller | Shares sold and normalized acquisition cost or WACA | Offer price or band, price multiple and gross proceeds | Estimated pre-tax, pre-fee gain and cost basis | Retained holding, lock-in and pledges | Source |
 | --- | --- | --- | --- | --- | --- |
+
+#### Objects and creditors
 
 | Object and recipient | Allocation or amount paid | Creditor or sponsor role and relationship | Verification or conflict mitigation | Source |
 | --- | --- | --- | --- | --- |
@@ -56,7 +62,7 @@ Cover material ownership, people, group and IP perimeter, related-party flows, l
 
 ### Pricing, outcomes and what to watch
 
-Use only verified valuations or explained scenarios based on cited inputs. Provide dates, share and EV bases, band endpoints when known, comparable definitions and a reason for peer selection. For a retrospective, show the original expectation and comparable post-listing result side by side. Finish with the few disclosures or developments that would change the view.
+Use both endpoints of a disclosed price band until a final price is verified. State the dates, shares, enterprise value basis, and why each peer is comparable. If neither a band nor a final price is disclosed, mark C15 **Not assessable** and give only sourced peer or private-round context labelled as non-offer prices. Keep draft blanks as disclosed and label them pending. For a retrospective, show the original expectation and comparable post-listing result side by side. Finish with the few disclosures or developments that would change the view.
 
 ### Evidence limits and source register
 
@@ -72,7 +78,18 @@ Access statuses are **read**, **partial**, **notice only**, **secondary**, **lea
 | Metric, date and perimeter | Formula | Inputs, units and source locators | Result and remaining difference |
 | --- | --- | --- | --- |
 
-Show reproducible calculations for material comparisons, including proceeds, seller economics, financial ratios, the cash reconciliation, lender roll-forward or valuation if used. Explain each adjustment and whether figures are rounded.
+Show reproducible calculations for material comparisons, including proceeds, seller economics, financial ratios, the cash reconciliation, lender roll-forward or valuation if used. Explain each adjustment and whether figures are rounded. Put the [capital event ledger](insider-economics.md#build-the-ledger) and historical round comparisons here.
+
+## Issuer comparison
+
+Use a shared title and comparison question. For each issuer, give its own header block with evidence grade, cutoff, status-check date, venue, deal stage, display units, and operative record. Follow it with that issuer's C01–C16 scorecard and the relevant grade-appropriate findings. A grade D issuer still gets its own lead sheet summary and scorecard.
+
+After the issuer sections, compare the measures that answer the question on compatible dates, accounting bases, and offer stages. State any conversion or normalization, and label remaining differences before drawing a conclusion. Keep one source register with a distinct ID for each record across issuers.
+
+| Measure and comparison basis | Issuer A and source | Issuer B and source | Difference or comparability limit |
+| --- | --- | --- | --- |
+
+Add a column for each additional issuer. Use the comparison filename in [the delivery instructions](../SKILL.md#final-qa).
 
 ## Short-form brief
 

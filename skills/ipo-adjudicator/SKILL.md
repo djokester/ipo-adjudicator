@@ -28,7 +28,7 @@ Start with [filing sources](references/filing-sources.md), the [offer-document m
 | Grade | Available evidence and output |
 | --- | --- |
 | **A · Filing read** | Inspected all material sections of the operative full filing needed for the stated scope. Produce the normal memo and mark individual gaps. |
-| **B · Partial** | Inspected filing evidence, but it omitted material sections of the operative filing, came from an abridged copy, or predated the operative version. Name exactly what was read and avoid carrying old terms forward as current. |
+| **B · Incomplete filing** | Inspected filing evidence, but it omitted material sections of the operative filing, came from an abridged copy, or predated the operative version. Name exactly what was read and avoid carrying old terms forward as current. |
 | **C · Secondary reconstruction** | An authoritative public record confirms the filing's identity and date, but you could not inspect the applicable filing text. Build a limited memo from official notices, independently reported facts and reproducible calculations. Keep these distinct from filing disclosures. |
 | **D · Lead sheet** | Could not confirm that the filing exists by the cutoff. Return a concise research lead sheet with verified context and missing records. Avoid inferred terms, valuations or judgments about unread disclosures. |
 
@@ -60,6 +60,6 @@ Run each gate as pass/fail. Repair failures before delivery, or remove or downgr
 3. **Numbers:** material numbers trace to observed units and locators. Share, proceeds, profit-to-cash and lender bridges tie on matched inputs, or the remaining difference is stated and limited. Ratios have compatible periods and numerator and denominator data.
 4. **Claims:** principal findings meet the evidence threshold, consider counterevidence, and distinguish procedural, unresolved and established facts.
 5. **Citations:** IDs resolve to distinct documents, locators were observed, and links were obtained rather than reconstructed. Reopen material URLs where possible. If retrieval fails, record the observed access and revise the claim's strength if the underlying evidence was never inspected.
-6. **Output:** the report follows the grade-appropriate format. No unfilled placeholders, unsupported numbers or duplicated tables remain.
+6. **Output:** the report follows the grade-appropriate format. Replace unfinished template placeholders such as `…`, `YYYY-MM-DD` and `[S#]`. Keep draft-filing blanks such as `[●]` as disclosed and label those terms pending. Check for unsupported numbers and duplicated tables.
 
-Save `ipo-adjudicator-<issuer-slug>-<YYYY-MM-DD>.md` in the requested folder or working directory if file output is available. Otherwise return the Markdown memo in chat.
+If file output is available, save the memo in the requested folder or working directory. Use `ipo-adjudicator-<issuer-slug>-<YYYY-MM-DD>.md` for a single issuer, `ipo-adjudicator-<slug-a>-vs-<slug-b>-<YYYY-MM-DD>.md` for two, and `ipo-adjudicator-comparison-<short-scope-slug>-<YYYY-MM-DD>.md` for larger comparisons. Otherwise return the Markdown memo in chat.

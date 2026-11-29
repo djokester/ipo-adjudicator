@@ -1,6 +1,6 @@
 # Auditor evidence
 
-For each comparable year, identify the auditor, signing date, entity, accounting basis, opinion and access status. Cover the issuer and any material subsidiary whose own auditor reports a significant item. Assign an explicit audit-check status in the [core scorecard](core-checks.md), even when the underlying report is missing or the local requirements do not apply.
+For each comparable year, identify the auditor, signing date, entity, accounting basis, opinion and access status. Cover the issuer and any material subsidiary whose own auditor reports a significant item. Assign a status for C06 in the [core scorecard](core-checks.md), even when the underlying report is missing or the local requirements do not apply.
 
 ## Find the right report
 
