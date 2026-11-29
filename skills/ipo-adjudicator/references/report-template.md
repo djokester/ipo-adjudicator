@@ -2,9 +2,7 @@
 
 Use the full memo for grade A, narrow it to the evidence read for grades B and C, and use the lead sheet for grade D. Keep cells to one or two short sentences. Put extended reasoning below the relevant table or in the appendix. Omit empty detail tables. Retain every core check in all variants.
 
-Include this disclosure once below the report title in every format, including comparisons, briefs and lead sheets:
-
-> **Financial disclosure:** This AI-generated memo checks public records for general information and education. It does not provide financial or investment advice, recommend applying for an IPO or buying, selling or holding securities, or assess investment suitability. Verify material facts against the original filings. Investing involves risk of loss. For personal investment advice in India, consult a SEBI-registered investment adviser.
+Include both paragraphs of the [notice for generated reports](../DISCLAIMER.md#notice-for-generated-reports) once below the report title. Use the same notice in the full memo, comparison, brief and lead sheet without omitting the liability limits or the protection for rights and liability that cannot lawfully be limited.
 
 ## IPO investigation · Issuer legal name
 
