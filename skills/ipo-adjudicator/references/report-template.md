@@ -2,6 +2,10 @@
 
 Use the full memo for grade A, narrow it to the evidence read for grades B and C, and use the lead sheet for grade D. Keep cells to one or two short sentences. Put extended reasoning below the relevant table or in the appendix. Omit empty detail tables. Retain every core check in all variants.
 
+Include this disclosure once below the report title in every format, including comparisons, briefs and lead sheets:
+
+> **Financial disclosure:** This AI-generated memo checks public records for general information and education. It does not provide financial or investment advice, recommend applying for an IPO or buying, selling or holding securities, or assess investment suitability. Verify material facts against the original filings. Investing involves risk of loss. For personal investment advice in India, consult a SEBI-registered investment adviser.
+
 ## IPO investigation · Issuer legal name
 
 **Evidence grade** A, B, C, or D · **As of** YYYY-MM-DD · **Status checked** YYYY-MM-DD
@@ -10,9 +14,9 @@ Use the full memo for grade A, narrow it to the evidence read for grades B and C
 
 **Operative record reviewed** exact document, version and date [S#], or scope and reason unavailable
 
-### Judgment and ranked flags
+### Evidence assessment and ranked findings
 
-Give the central assessment, its best supporting evidence and strongest countercase, and the fact most likely to change it. Start with the most consequential supported finding. Rank by impact and strength of evidence. Reserve **High** for potentially consequential issues such as effects on offer economics, cash generation, control, or the ability to operate. Use **Medium** for a meaningful but more contained issue and **Low** for a limited issue worth tracking. State the evidentiary limits separately from severity. If the record is too limited for a finding, start with what can be verified and what remains open.
+State what the records establish, the strongest counterevidence, and the fact most likely to resolve the remaining uncertainty. Rank individual findings by impact and strength of evidence. Reserve **High** for potentially consequential issues such as effects on offer economics, cash generation, control, or the ability to operate. Use **Medium** for a meaningful but more contained issue and **Low** for a limited issue worth tracking. Severity describes the individual issue and its scope. Do not give an investment rating or a conclusion about whether to participate. If the record is too limited for a finding, start with what can be verified and what remains open.
 
 | Severity | Finding and exposure | Evidence ID | Countercase | What would resolve it |
 | --- | --- | --- | --- | --- |
@@ -62,7 +66,7 @@ Cover material ownership, people, group and IP perimeter, related-party flows, l
 
 ### Pricing, outcomes and what to watch
 
-Use both endpoints of a disclosed price band until a final price is verified. State the dates, shares, enterprise value basis, and why each peer is comparable. If neither a band nor a final price is disclosed, mark C15 **Not assessable** and give only sourced peer or private-round context labelled as non-offer prices. Keep draft blanks as disclosed and label them pending. For a retrospective, show the original expectation and comparable post-listing result side by side. Finish with the few disclosures or developments that would change the view.
+Use both endpoints of a disclosed price band until a final price is verified. State the dates, shares, enterprise value basis, and why each peer is comparable. Present the resulting market capitalizations and multiples as calculations at those terms. Do not infer a fair price, a return target or investment attractiveness. If neither a band nor a final price is disclosed, mark C15 **Not assessable** and give only sourced peer or private-round context labelled as non-offer prices. Keep draft blanks as disclosed and label them pending. For a retrospective, show the original expectation and comparable post-listing result side by side. Finish with the few disclosures or developments that would clarify the evidence.
 
 ### Evidence limits and source register
 
@@ -93,7 +97,7 @@ Add a column for each additional issuer. Use the comparison filename in [the del
 
 ## Short-form brief
 
-When the user asks for a brief, use the same header, short judgment, ranked findings, compact 16-row scorecard, evidence limits and source IDs. Include only controlling tables and put detailed computations in a short appendix. For grade B, name the filing version and sections actually read. For grade C, name the authoritative confirmation and date, list the notices and other records read, and label any secondary reconstruction. Withhold unsupported numbers at every grade.
+When the user asks for a brief, use the same header, short evidence assessment, ranked findings, compact 16-row scorecard, evidence limits and source IDs. Include only controlling tables and put detailed computations in a short appendix. For grade B, name the filing version and sections actually read. For grade C, name the authoritative confirmation and date, list the notices and other records read, and label any secondary reconstruction. Withhold unsupported numbers at every grade.
 
 ## Grade D lead sheet
 
