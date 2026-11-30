@@ -1,6 +1,6 @@
 # Investigation playbook
 
-Run the [core checks](core-checks.md) for every issuer. Use this playbook for the calculations and report the impact of material findings on the business, financing needs, or offer price. Treat unexplained patterns as questions to investigate.
+Run the [core checks](core-checks.md) for every issuer. Use this playbook for the calculations and report how material findings affect the business, financing needs, offer terms or inputs to disclosed valuation multiples. Treat unexplained patterns as questions to investigate.
 
 ## Offer and ownership bridge
 

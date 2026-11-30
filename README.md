@@ -2,21 +2,21 @@
 
 Give this Agent Skill a company name or public filing and it will write a cited IPO investigation. It works with Indian DRHPs and RHPs as well as public prospectuses in other markets. The memo shows who gets the proceeds, how profits translate into cash, and what evidence could change the assessment.
 
-## Financial disclosure
+## Disclaimer and limitation of liability
 
-IPO Adjudicator is an AI-assisted tool for checking public filings and other public records for general information and education. Neither the project author nor the skill provides financial or investment advice, a recommendation to apply for an IPO or to buy, sell or hold securities, or an offer or solicitation to transact. Using the skill alone does not create an adviser-client relationship with the project author.
+IPO Adjudicator is an AI-assisted tool for checking public filings and other public records for general information and education. The software and its copyright holder do not offer financial or investment advice or create an adviser-client relationship through use of the skill alone.
 
-Each memo identifies the records it examines and distinguishes issuer statements, calculated results and interpretations. An AI-generated memo does not speak on behalf of the project author or the sources it cites.
+Each memo identifies the records it examines and distinguishes issuer statements, calculated results and interpretations. AI-generated analysis does not speak on behalf of the software's copyright holder or the sources it cites.
 
-AI-generated summaries and calculations can be incomplete, inaccurate or out of date. Verify material facts against the operative prospectus and other original sources. Do not rely on the output as the basis for an investment decision. You are responsible for your decisions, and investing in securities involves market risk, including loss of capital. For advice on your circumstances in India, consult a SEBI-registered investment adviser. [SEBI investor guidance](https://investor.sebi.gov.in/cautiontoinvestor.html)
+Verify material facts against the operative prospectus and other original sources. Investing involves market risk, including loss of capital. For personal advice, consult an adviser authorised in your jurisdiction. See [SEBI investor guidance](https://investor.sebi.gov.in/cautiontoinvestor.html) for India.
 
-**No warranties and limitation of liability.** The skill and its outputs are provided “as is” without warranties of accuracy, completeness, timeliness or fitness for a particular purpose. To the fullest extent permitted by applicable law, the project author and maintainers disclaim liability for losses or damages arising from use of or reliance on the skill or its outputs, including investment losses. Nothing here limits any rights or liability that applicable law does not allow to be limited. See [the license, section 5](LICENSE) and the [disclosure included with the skill](skills/ipo-adjudicator/DISCLAIMER.md).
+The [bundled disclaimer](skills/ipo-adjudicator/DISCLAIMER.md) contains the full no-advice notice and the software copyright holder's warranty and liability terms, subject to applicable law. Section 5 of the [license](LICENSE) separately addresses warranties for the licensed skill and the licensor's liability to licensees.
 
-**For publishers and service providers covering Indian securities:** SEBI regulates investment advice separately from research and opinions about securities and public offers. Before publishing or supplying issuer-specific analysis, check which registration, disclosure or other requirements apply. Where required, publishers and providers are responsible for disclosing their identity, registration status, financial interests, material conflicts and compensation, and for disclosing the extent of AI use to clients. SEBI assesses the content and how it is offered. This notice does not replace regulatory obligations or imply SEBI registration or endorsement. [SEBI Investment Advisers Regulations, regulations 2 and 3](https://www.sebi.gov.in/legal/regulations/nov-2025/securities-and-exchange-board-of-india-investment-advisers-regulations-2013-and-securities-last-amended-on-november-25-2025-_98246.html) · [SEBI Research Analysts Regulations, regulations 2–4, 19 and 21](https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-research-analysts-regulations-2014-last-amended-on-october-10-2026-_105294.html)
+**For publishers and service providers covering Indian securities:** SEBI regulates investment advice and research separately. The Investment Advisers Regulations exclude advice in specified media widely available to the public from their definition of investment advice. The Research Analysts Regulations have no equivalent public-media exclusion and separately address public opinions on securities and public offers. Issuer-specific research or an IPO opinion provided as a business for direct or indirect consideration can be regulated even without a buy or sell call. An educational or no-advice label does not create an exemption. Regulation 4 also requires persons outside India issuing covered research on securities listed or proposed for listing on an Indian exchange to have an agreement with a registered research analyst or research entity. [SEBI Investment Advisers Regulations, regulations 2–4 and 18](https://www.sebi.gov.in/legal/regulations/nov-2025/securities-and-exchange-board-of-india-investment-advisers-regulations-2013-and-securities-last-amended-on-november-25-2025-_98246.html) · [SEBI Research Analysts Regulations, regulations 2–4 and 18–21](https://www.sebi.gov.in/legal/regulations/oct-2026/securities-and-exchange-board-of-india-research-analysts-regulations-2014-last-amended-on-october-10-2026-_105294.html)
 
-For a memo intended for public or client distribution, keep any applicable [publisher disclosures](skills/ipo-adjudicator/references/report-template.md#publisher-disclosures) separate from the filing analysis. A cited source's affiliation, registration or disclaimer does not transfer to the memo or its publisher.
+Check the [publisher guidance](skills/ipo-adjudicator/references/publisher-guidance.md) before distributing a memo or a public post. Keep the publisher's applicable identity, registration status, interests, conflicts, compensation and AI-use disclosures separate from the filing analysis. Paid or client use may need separate commercial permission under the [license](#license).
 
-The skill uses disclosed offer terms for factual calculations and limits Indian secondary-market price comparisons to permitted historical data. SEBI's educational price-data circular updated the applicable lag to 30 days from 1 July 2026. Check its scope and the source's data terms before using market prices in educational material. [SEBI price-data circular](https://www.sebi.gov.in/legal/circulars/may-2026/norms-for-sharing-and-usage-of-price-data-for-educational-purposes_101293.html)
+The skill can cite offer terms and price-based figures as disclosed in filings. As a project policy, separately retrieved secondary-market prices for securities traded on Indian exchanges must be at least 30 days old and usable under the source's terms. SEBI's circular separately addresses sharing market data for investor education and using recent prices to indicate future prices, advice or recommendations. [Skill price policy](skills/ipo-adjudicator/SKILL.md#market-price-data) · [SEBI price-data circular](https://www.sebi.gov.in/legal/circulars/may-2026/norms-for-sharing-and-usage-of-price-data-for-educational-purposes_101293.html)
 
 ## Install
 
@@ -68,6 +68,7 @@ Investigate the <Company> IPO.
 Any red flags in the <Company> DRHP?
 Use ipo-adjudicator to investigate <public filing URL> as of <date>.
 Compare <Company A> and <Company B>'s use of proceeds and check what happened after listing.
+Draft a short public post with cited findings from <Company>'s DRHP.
 ```
 
 - **Claude Code** and **Copilot CLI** accept `/ipo-adjudicator` followed by the issuer or filing. **VS Code Copilot** lists the skill in the chat `/` menu.
@@ -79,7 +80,7 @@ The skill uses the harness's public web and PDF tools and needs no separate runt
 
 If web access or a filing is unavailable, attach a copy or provide an official link when you can. Without it, the skill delivers the report or lead sheet that available evidence supports and marks any unresolved or inaccessible records.
 
-The full memo includes a filing timeline, offer and ownership bridge, financial reconstruction, forensic scorecard, independent checks, valuation where supported, and a source register. It can also test a specific claim, compare issuers, or check an original prospectus against later disclosures. The skill saves a Markdown report when it can write files and returns it in chat otherwise.
+The full memo includes a filing timeline, offer and ownership bridge, financial reconstruction, forensic scorecard, independent checks, valuation where supported, and a source register. It can also test a claim, compare issuers, or check an original prospectus against later disclosures. For a public post, it produces a draft alongside the evidence memo. The skill saves a Markdown report when it can write files and returns it in chat otherwise.
 
 ## Validate changes
 
