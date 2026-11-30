@@ -4,6 +4,10 @@ Use the full memo for grade A, narrow it to the evidence read for grades B and C
 
 Include both paragraphs of the [notice for generated reports](../DISCLAIMER.md#notice-for-generated-reports) once below the report title. Use the same notice in the full memo, comparison, brief and lead sheet without omitting the liability limits or the protection for rights and liability that cannot lawfully be limited.
 
+### Publisher disclosures
+
+When preparing a memo for public or client distribution, place a short separate block after the general notice. Identify the actual publisher and any analyst or reviewer responsible for this memo, when applicable. Give verified registration details only for the named holder and the role they actually performed. Attribute confirmed, issuer-specific financial interests, holdings, compensation, sponsorship and other material conflicts to the person or entity that disclosed them. State the extent of AI use where required. Do not transfer a publisher's or analyst's registration, disclosures or disclaimer from another work. If applicable details are unavailable, identify what needs confirmation and mark the publication copy as a draft for publisher review.
+
 ## IPO investigation · Issuer legal name
 
 **Evidence grade** A, B, C, or D · **As of** YYYY-MM-DD · **Status checked** YYYY-MM-DD
@@ -14,7 +18,7 @@ Include both paragraphs of the [notice for generated reports](../DISCLAIMER.md#n
 
 ### Evidence assessment and ranked findings
 
-State what the records establish, the strongest counterevidence, and the fact most likely to resolve the remaining uncertainty. Rank individual findings by impact and strength of evidence. Reserve **High** for potentially consequential issues such as effects on offer economics, cash generation, control, or the ability to operate. Use **Medium** for a meaningful but more contained issue and **Low** for a limited issue worth tracking. Severity describes the individual issue and its scope. Do not give an investment rating or a conclusion about whether to participate. If the record is too limited for a finding, start with what can be verified and what remains open.
+Lead with the most consequential finding and the figures or terms that support it. Explain why it matters to the business or offer mechanics. Distinguish the issuer's disclosure, calculations made from it and any inference, then show the strongest counterevidence and what would resolve the uncertainty. Rank individual findings by impact and strength of evidence. Reserve **High** for potentially consequential issues such as effects on offer economics, cash generation, control, or the ability to operate. Use **Medium** for a meaningful but more contained issue and **Low** for a limited issue worth tracking. Severity describes the individual issue and its scope. Do not give an investment rating or a conclusion about whether to participate. If the record is too limited for a finding, start with what can be verified and what remains open.
 
 | Severity | Finding and exposure | Evidence ID | Countercase | What would resolve it |
 | --- | --- | --- | --- | --- |
